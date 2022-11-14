@@ -2,7 +2,6 @@ Ideas---
 
 Reason for character growth/call to action ideas--
 
-```
 On the way back from a trip, kills another forager for supplies, but quickly finds it was a party. Four more in total. He tries to stay and fight, but becomes wounded, a bullet traveled through his right hand, and into his shoulder.
 Runs home with the group in tow, hiding inside of his home. The troupe bangs at his door, and after a few hits starts trying to bypass the locks.
 
@@ -25,6 +24,3 @@ Outside, the group has all but bisected the door. The door was just thick enough
 Exhaling as much as possible, he rips off the oxygen mask. His ears and nose leak blood. Vision is becoming difficult and focus fades in and out. He fumbles his hands onto his chest, pulling a golf ball sized object off his chest. Made of dynamite wrapped in silver tape, he, as carefully as he can, throws it at the door and it thuds to the ground. "Twenty atmospheres.." 
 
 The men are heard grunting outside. Kicking the door incessantly, they seem rabid to take what is inside. As the men are heard screaming, putting their all into this final kick, he pulls his gun from his prosthetic leg. Reality fading, morphing into a blurred existence of shapes and colors, he aims for the explosive and fires.
-
-
-```
