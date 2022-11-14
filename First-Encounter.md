@@ -3,6 +3,10 @@
 * His stuff is destroyed. He needs to forage more. His desiccators, food and water supply have been decimated from this encounter.
 * He also needs to fix his house, and maybe find a better way for travel.
 
+
+***
+
+
 On the way back from a trip, kills another forager for supplies, but quickly finds it was a party. Four more in total. He tries to stay and fight, but becomes wounded, a bullet traveled through his right hand, and into his shoulder.
 Runs home with the group in tow, hiding inside of his home. The troupe bangs at his door, and after a few hits starts trying to bypass the locks.
 
